@@ -1,0 +1,1 @@
+Welcome, teacher, to the wiki of TicketMachine project.
