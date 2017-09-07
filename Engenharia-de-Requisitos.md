@@ -90,20 +90,20 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ## Protótipos
 ### Tela principal
-[Tela principal](https://i.imgur.com/VkYIZBQ.png)
+![Tela principal](https://i.imgur.com/VkYIZBQ.png)
 
 ## Projeto orientado a objetos
 ### Diagrama de classe principal
-[Diagrama de classe principal](https://i.imgur.com/EoGkvau.png)
+![Diagrama de classe principal](https://i.imgur.com/EoGkvau.png)
 
 ### Diagrama de classe de interação
-[Diagrama de classe de interação](https://i.imgur.com/JhBMbIM.png)
+![Diagrama de classe de interação](https://i.imgur.com/JhBMbIM.png)
 
 ### Diagrama de seqüência - Inserir dinheiro
-[Diagrama de seqüência - Inserir dinheiro](https://i.imgur.com/1gG75XV.png)
+![Diagrama de seqüência - Inserir dinheiro](https://i.imgur.com/1gG75XV.png)
 
 ### Diagrama de seqüência - Solicitar bilhete 
-[Diagrama de seqüência - Solicitar bilhete ](https://i.imgur.com/zWEEglS.png)
+![Diagrama de seqüência - Solicitar bilhete](https://i.imgur.com/zWEEglS.png)
 
 ### Diagrama de seqüência - Solicitar troco
 ![Diagrama de seqüência - Solicitar troco](https://i.imgur.com/Iddbyq1.png)
