@@ -40,3 +40,29 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||2. Enquanto o cliente não retirar a nota de papel-moeda, o sistema informa que a nota de papel-moeda é inválida|
 |3.O cliente retira a nota de papel-moeda||
 ||4. Volta ao passo 6. do fluxo principal|
+
+### CSU02 - Solicitar bilhete
+|Identificador|CSU02|
+|---|---|
+|Nome|Solicitar bilhete|
+|Atores|Cliente|
+|Sumário|Um único bilhete de transporte é impresso|
+|Complexidade|Médio|
+|Regras de negócio|N/D|
+|Pré-condições|N/D|
+|Pós-condições|Um bilhete é impresso e seu valor é debitado do saldo disponível|
+|Pontos de inclusão|N/D|
+|Pontos de exclusão|N/D|
+
+#### Fluxo principal
+|Ações do ator|Ações do sistema|
+|---|---|
+|1. O cliente solicita impressão do bilhete de transporte||
+||2. O sistema verifica o saldo e emite o bilhete|
+||3. O sistema informa o saldo atual. Caso de uso é encerrado|
+
+#### Fluxo de exceção 1: 2a. o saldo é insuficiente para emissão do bilhete
+|Ações do ator|Ações do sistema|
+|---|---|
+||1. O sistema informa que o saldo é insuficiente|
+||2. Volta ao passo 3 do fluxo principal|
