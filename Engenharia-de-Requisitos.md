@@ -7,7 +7,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |Cliente|Usuário da máquina de vender bilhetes|
 
 ## Diagrama dos casos de uso
-[Diagrama dos caso de uso](https://i.imgur.com/oXQm6ze.png)
+![Diagrama dos caso de uso](https://i.imgur.com/oXQm6ze.png)
 
 ## Especificação dos casos de uso
 ### CSU01 - Inserir dinheiro
@@ -100,10 +100,10 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 [Diagrama de classe de interação](https://i.imgur.com/JhBMbIM.png)
 
 ### Diagrama de seqüência - Inserir dinheiro
-[Imgur](https://i.imgur.com/1gG75XV.png)
+[Diagrama de seqüência - Inserir dinheiro](https://i.imgur.com/1gG75XV.png)
 
 ### Diagrama de seqüência - Solicitar bilhete 
-[Imgur](https://i.imgur.com/zWEEglS.png)
+[Diagrama de seqüência - Solicitar bilhete ](https://i.imgur.com/zWEEglS.png)
 
 ### Diagrama de seqüência - Solicitar troco
-[Imgur](https://i.imgur.com/Iddbyq1.png)
+![Diagrama de seqüência - Solicitar troco](https://i.imgur.com/Iddbyq1.png)
