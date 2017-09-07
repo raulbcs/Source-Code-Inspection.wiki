@@ -1,1 +1,1 @@
-Welcome to the Source-Code-Inspection wiki!
+Welcome to the TicketMachine wiki!
