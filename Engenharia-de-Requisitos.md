@@ -47,7 +47,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |Nome|Solicitar bilhete|
 |Atores|Cliente|
 |Sumário|Um único bilhete de transporte é impresso|
-|Complexidade|Médio|
+|Complexidade|Fácil|
 |Regras de negócio|N/D|
 |Pré-condições|N/D|
 |Pós-condições|Um bilhete é impresso e seu valor é debitado do saldo disponível|
@@ -66,3 +66,44 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |---|---|
 ||1. O sistema informa que o saldo é insuficiente|
 ||2. Volta ao passo 3 do fluxo principal|
+
+#### CSU03 - Solicitar troco
+|Identificador|CSU03|
+|---|---|
+|Nome|Solicitar troco|
+|Atores|Cliente|
+|Sumário|O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.|
+|Complexidade|Fácil|
+|Regras de negócio|N/D|
+|Pré-condições|N/D|
+|Pós-condições|O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.|
+|Pontos de inclusão|N/D|
+|Pontos de exclusão|N/D|
+
+#### Fluxo principal
+|Ações do ator|Ações do sistema|
+|---|---|
+|1. O cliente solicita devolução do saldo restante como troco||
+||2. O sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda|
+||3. O sistema zera o valor do saldo|
+||4. O sistema informa o saldo atual. Caso de uso encerrado|
+
+## Protótipos
+### Tela principal
+[Tela principal](https://i.imgur.com/VkYIZBQ.png)
+
+## Projeto orientado a objetos
+### Diagrama de classe principal
+[Diagrama de classe principal](https://i.imgur.com/EoGkvau.png)
+
+### Diagrama de classe de interação
+[Diagrama de classe de interação](https://i.imgur.com/JhBMbIM.png)
+
+### Diagrama de seqüência - Inserir dinheiro
+[Imgur](https://i.imgur.com/1gG75XV.png)
+
+### Diagrama de seqüência - Solicitar bilhete 
+[Imgur](https://i.imgur.com/zWEEglS.png)
+
+### Diagrama de seqüência - Solicitar troco
+[Imgur](https://i.imgur.com/Iddbyq1.png)
